@@ -11,7 +11,7 @@ Bean Validation (jakarta.validation)
 Spring Security + JWT (biblioteca jjwt 0.12.6)
 Lombok
 JUnit 5
-Arquitetura
+Arquitetura 
 
 O projeto é organizado em camadas. Uma requisição segue este caminho:
 
